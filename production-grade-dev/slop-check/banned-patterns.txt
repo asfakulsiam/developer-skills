@@ -1,0 +1,24 @@
+# Format: LABEL ||| REGEX
+# Each regex is matched case-insensitively against prose.
+
+Em-dash overuse              ||| —.*—.*—
+Rule of three (adjective)    ||| \b\w+,\s+\w+,\s+and\s+\w+\b
+Bold bullet title            ||| ^\*\*[^*]+\*\*\s*[—:-]
+Openers: today's world       ||| [Ii]n today'?s\s+(fast[- ]paced|digital|modern|ever[- ]evolving)
+Openers: world where         ||| [Ii]n a\s+(world|time|era)\s+where
+Openers: ever-evolving       ||| ever[- ](evolving|changing|growing)
+Not just X, it's Y           ||| not\s+just\s+\w+[\s\S]{0,40}it'?s\s+\w+
+# From the Copy checklist (masterCheckList.md, items 2-3):
+Two-beat antithesis          ||| not\s+just\s+[^.\n]{1,40}\bbut\b
+Aphorism formula             ||| it'?s\s+not\s+[^.\n]{1,40},\s*it'?s\b
+Whether you're X or Y        ||| whether\s+you'?re\s+[^.,]{1,40}\s+or\s+[^.,]{1,40}
+At the end of the day        ||| at the end of the day
+The bottom line              ||| the bottom line is
+That being said              ||| that being said
+Without further ado          ||| without further ado
+Let's dive in                ||| let'?s\s+(dive|dig)\s+(in|into)
+Spoiler alert                ||| spoiler alert
+It's important to note       ||| it'?s important to note
+In conclusion                ||| ^\s*in conclusion\b
+Here's the thing             ||| here'?s the thing
+The truth is                 ||| the truth is[,:]
