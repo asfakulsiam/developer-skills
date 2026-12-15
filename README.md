@@ -6,21 +6,23 @@ Zero runtime dependencies for the skill itself. The gates need `bash` and `pytho
 
 ## Install
 
-Pick the path your agent reads skills from:
+This repository is the skill: `SKILL.md` sits at the root. Clone it into the folder your agent reads skills from, under the name `production-grade-dev`:
 
 ```bash
+REPO=https://github.com/asfakulsiam/developer-skills.git
 # Claude Code (user-wide)
-cp -r production-grade-dev ~/.claude/skills/
+git clone $REPO ~/.claude/skills/production-grade-dev
 # Claude Code (project)
-cp -r production-grade-dev .claude/skills/
+git clone $REPO .claude/skills/production-grade-dev
 # Codex, Cursor, Gemini CLI, OpenCode, Windsurf, Copilot (Agent Skills format)
-cp -r production-grade-dev .agents/skills/
+git clone $REPO .agents/skills/production-grade-dev
 ```
 
-Then copy the gates into the project root, so hooks and CI can run them:
+Then copy the gates into the project root, so hooks and CI can run them (use the path you cloned to):
 
 ```bash
-cp -r production-grade-dev/slop-check production-grade-dev/scripts .
+SKILL=~/.claude/skills/production-grade-dev
+cp -r $SKILL/slop-check $SKILL/scripts .
 chmod +x scripts/*.sh slop-check/*.sh
 npm i -D eslint @eslint/js typescript-eslint     # JS/TS projects only
 ```

@@ -809,7 +809,7 @@ furthermore moreover additionally consequently notwithstanding nevertheless
 ## §18 File tree
 
 ```
-production-grade-dev/
+production-grade-dev/   (repository root; clone it under this name)
   SKILL.md
   README.md
   checklists/
