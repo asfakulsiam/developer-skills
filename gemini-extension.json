@@ -1,0 +1,6 @@
+{
+  "name": "production-grade-dev",
+  "version": "1.0.0",
+  "description": "A strict, self-contained engineering skill for coding agents: audit, plan and approval first, one locked stack, inline architecture, database, state, copy, SEO, performance and security standards, and slop gates that block delivery until they pass.",
+  "contextFileName": "GEMINI.md"
+}

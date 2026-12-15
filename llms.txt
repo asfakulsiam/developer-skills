@@ -1,0 +1,11 @@
+# Production Grade Dev
+
+> A strict, self-contained engineering skill for coding agents by asfakulsiam: audit, plan and approval first, one locked stack, inline standards, and slop gates that block delivery until they pass. MIT licensed.
+
+- Version: 1.0.0
+- [Skill entry point](skills/production-grade-dev/SKILL.md): flow, stack lock, conflict rulings, standards, gates
+- [Checklists](skills/production-grade-dev/checklists/): copy, SEO, performance, security
+- [Reference](skills/production-grade-dev/reference/): architecture, database, state choreography
+- [Gates](skills/production-grade-dev/slop-check/) and [runner](skills/production-grade-dev/scripts/slop-check.sh)
+- [Single-file edition](dist/production-grade-dev.md): for chat tools without a shell
+- Install: `npx skills add asfakulsiam/developer-skills`

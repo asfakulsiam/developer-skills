@@ -1,12 +1,11 @@
 ---
 name: production-grade-dev
-description: >
-  Load first, before any build, fix, design, database, architecture, copy, SEO,
-  security or launch task: forces audit, plan and an approval gate, routes the
-  task to one locked stack, then blocks delivery until the inline standards and
-  slop gates pass.
+description: Use first, before any build, fix, design, database, architecture, copy, SEO, security or launch task on a website or web app, when the result must be production-grade instead of AI-default. It forces an audit, a plan and an approval gate, routes the task to one locked stack, then blocks delivery until the inline standards, checklists and slop gates pass.
 license: MIT
-version: 1.0.0
+metadata:
+  author: asfakulsiam
+  version: 1.0.0
+  repository: https://github.com/asfakulsiam/developer-skills
 ---
 
 # production-grade-dev
@@ -721,7 +720,7 @@ Nothing counts as working until it has run end to end. On a new machine or a new
 1. Fresh folder, empty git repo.
 2. Install Tier 0 and the Tier 1 picks per step 6; confirm the host was detected and skips are logged in `.agent/install.log`.
 3. `bash scripts/verify-stack.sh` exits 0.
-4. Drop in the `AGENTS.md` / `CLAUDE.md` trigger from `README.md`.
+4. Drop in the `AGENTS.md` / `CLAUDE.md` trigger from this skill's `README.md`.
 5. Build a tiny app (a todo app is enough) through the §5 row; confirm the lock file picks.
 6. Every component hits the §10 matrix (button, input, list, modal, toast).
 7. `bash scripts/slop-check.sh --keep-going` passes, or the failures are caught and fixed.
@@ -809,9 +808,10 @@ furthermore moreover additionally consequently notwithstanding nevertheless
 ## §18 File tree
 
 ```
-production-grade-dev/   (repository root; clone it under this name)
+production-grade-dev/   (installed by npx skills add; lives in skills/ in the repository)
   SKILL.md
-  README.md
+  VERSION
+  README.md            (project wiring: gates, hooks, CI, trigger)
   checklists/
     copy.md
     seo.md

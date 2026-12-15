@@ -1,0 +1,29 @@
+{
+  "name": "production-grade-dev",
+  "version": "1.0.0",
+  "description": "A strict, self-contained engineering skill for coding agents: audit, plan and approval first, one locked stack, inline architecture, database, state, copy, SEO, performance and security standards, and slop gates that block delivery until they pass.",
+  "author": {
+    "name": "asfakulsiam",
+    "url": "https://github.com/asfakulsiam"
+  },
+  "homepage": "https://github.com/asfakulsiam/developer-skills",
+  "repository": "https://github.com/asfakulsiam/developer-skills",
+  "license": "MIT",
+  "keywords": [
+    "engineering",
+    "production",
+    "security",
+    "seo",
+    "performance",
+    "anti-slop",
+    "architecture",
+    "database"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Production Grade Dev",
+    "shortDescription": "Audit, plan, approve, build, then pass the gates",
+    "developerName": "asfakulsiam",
+    "category": "Development"
+  }
+}

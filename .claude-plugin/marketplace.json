@@ -1,0 +1,35 @@
+{
+  "$schema": "https://www.schemastore.org/claude-code-marketplace.json",
+  "name": "production-grade-dev",
+  "owner": {
+    "name": "asfakulsiam",
+    "url": "https://github.com/asfakulsiam"
+  },
+  "metadata": {
+    "description": "Production Grade Dev by asfakulsiam",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "production-grade-dev",
+      "source": "./",
+      "description": "A strict, self-contained engineering skill for coding agents: audit, plan and approval first, one locked stack, inline architecture, database, state, copy, SEO, performance and security standards, and slop gates that block delivery until they pass.",
+      "version": "1.0.0",
+      "author": {
+        "name": "asfakulsiam"
+      },
+      "license": "MIT",
+      "keywords": [
+        "engineering",
+        "production",
+        "security",
+        "seo",
+        "performance",
+        "anti-slop",
+        "architecture",
+        "database"
+      ],
+      "category": "development"
+    }
+  ]
+}
