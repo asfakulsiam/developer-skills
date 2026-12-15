@@ -142,6 +142,8 @@ Every gate exits 1 on failure. A deliverable that fails any gate is blocked loca
 
 ## Provenance
 
+The ten source documents are kept in a private repository. This skill does not need them at runtime.
+
 | Source file (lines) | Feeds |
 |---|---|
 | masterResource.md (737) | SKILL.md §2, §3.1, §6, §7, §13 (post-launch), §16; reference/architecture.md (pattern contract, roadmap) |
